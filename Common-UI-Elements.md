@@ -1,7 +1,5 @@
-## Common UI Elements
 
-
-We explore a variety of websites, apps, and other user interfaces every day. However, it may be sometimes challenging for techies and novice UI/UX designers to recognize and name some commonly used UI elements. Here I am sharing few often-used UI elements, which you may identify for sure, but may not be able to name correctly. Give a thumbs-up if you like the post! 
+> We explore a variety of websites, apps, and other user interfaces every day. However, it may be sometimes challenging for techies and novice UI/UX designers to recognize and name some commonly used UI elements. Here I am sharing few often-used UI elements, which you may identify for sure, but may not be able to name correctly. Give a thumbs-up if you like the post!
  
  
 
